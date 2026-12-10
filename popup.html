@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PureRadar</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="panel">
+    <!-- Top Header -->
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="PureRadar" class="brand-icon" />
+        <div class="brand-text">
+          <div class="title-row">
+            <h1>PureRadar</h1>
+            <span class="pulse-wrap" id="pulseWrap">
+              <span class="pulse-ring"></span>
+              <span class="pulse-dot"></span>
+            </span>
+          </div>
+          <p id="statusSub">后台监听中</p>
+        </div>
+      </div>
+      <label class="switch" title="开启或暂停后台关键词监听">
+        <input type="checkbox" id="enabledToggle" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <!-- Keywords & Interval Card -->
+    <section class="card">
+      <div class="sec-head">
+        <span class="sec-title">监听关键词</span>
+        <div class="seg" role="radiogroup" aria-label="检测频率">
+          <button type="button" class="seg-btn" data-min="0.5">30s</button>
+          <button type="button" class="seg-btn" data-min="1">1m</button>
+          <button type="button" class="seg-btn" data-min="2">2m</button>
+        </div>
+      </div>
+
+      <div class="kw-list" id="kwList"></div>
+
+      <div class="kw-input-row">
+        <input type="text" id="kwInput" maxlength="20" placeholder="输入关键词回车添加（如 Gemini、福利）" />
+        <button type="button" id="kwAddBtn" class="add-btn">添加</button>
+      </div>
+
+      <div class="action-bar">
+        <button type="button" id="checkNowBtn" class="pill-btn primary">↻ 立即检测</button>
+        <button type="button" id="testNotifBtn" class="pill-btn">🔔 测试弹窗</button>
+      </div>
+    </section>
+
+    <!-- Recent Hits Card -->
+    <section class="card hits-card">
+      <div class="sec-head">
+        <span class="sec-title">最近命中新帖 <span class="unread-badge" id="unreadBadge"></span></span>
+        <div class="mini-links">
+          <button type="button" id="markReadBtn" class="link-btn">全部已读</button>
+          <button type="button" id="clearHitsBtn" class="link-btn">清空</button>
+        </div>
+      </div>
+
+      <div class="hit-list" id="hitList">
+        <div class="empty">暂无命中记录，发现匹配新帖将自动弹出桌面通知</div>
+      </div>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
