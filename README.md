@@ -12,12 +12,20 @@
 
 ## 安装使用
 
-### 方式一：下载 Release 发布包（推荐）
+### 方式一：油猴 / 脚本猫一键安装（最省事）
+已安装 **Tampermonkey（油猴）**、**ScriptCat（脚本猫）** 或 **Violentmonkey** 的用户，直接点击下方任意链接即可自动弹出安装界面：
+
+- 🚀 **GitHub Raw 一键安装**：[点击安装 PureRadar.user.js](https://raw.githubusercontent.com/sunshineBoy-code/PureRadar/main/userscript/PureRadar.user.js)
+- ⚡ **国内加速镜像安装（jsDelivr）**：[点击安装 PureRadar.user.js](https://cdn.jsdelivr.net/gh/sunshineBoy-code/PureRadar@main/userscript/PureRadar.user.js)
+
+> 说明：脚本版只要浏览器保持至少一个 `linux.sb` 标签页开启（可挂后台）即可自动监听并弹桌面通知，多标签页内置防重锁，不会重复弹窗；如需**完全不打开网页也能后台监听**，推荐使用下方 Chrome/Edge 扩展版。
+
+### 方式二：Chrome / Edge 浏览器扩展版（支持纯后台免开网页）
 1. 前往本仓库 [Releases](https://github.com/sunshineBoy-code/PureRadar/releases) 页面，下载最新版 `PureRadar-v1.0.0.zip` 并解压。
 2. 打开 Chrome / Edge 浏览器，地址栏输入 `chrome://extensions/`（或 `edge://extensions/`）。
 3. 开启右上角 **开发者模式**，点击 **加载已解压的扩展程序**，选择解压后的文件夹即可。
 
-### 方式二：克隆源码加载
+### 方式三：克隆源码加载
 ```bash
 git clone https://github.com/sunshineBoy-code/PureRadar.git
 ```
